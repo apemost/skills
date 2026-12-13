@@ -4,8 +4,8 @@ Andrew's agent skills.
 
 ## Install
 
-The native plugin installs the skills and a hook that restores task-manager
-guidance after context compaction.
+The Claude Code, Codex, and OpenCode v2 plugins include `task-manager`,
+`use-subagents`, and a task recovery hook for context compaction.
 
 ### Claude Code
 
@@ -22,6 +22,15 @@ codex plugin add apemost-skills@apemost
 ```
 
 Review and trust the hook in Codex with `/hooks`.
+
+### OpenCode v2
+
+OpenCode keeps existing skills with the same IDs and loads any missing ones
+from the plugin.
+
+```sh
+opencode plugin add 'github:apemost/skills#main'
+```
 
 ### Other agents
 

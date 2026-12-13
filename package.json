@@ -1,0 +1,10 @@
+{
+  "name": "apemost-skills",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./hooks/opencode.js"
+  },
+  "files": ["hooks/opencode.js", "skills"]
+}
