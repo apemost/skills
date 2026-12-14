@@ -6,6 +6,7 @@
         "hooks": [
           {
             "type": "command",
+            "statusMessage": "Restoring task context after compaction",
             "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start-task-manager.py\""
           }
         ]
